@@ -1,5 +1,8 @@
 # Bundle Update Log
 
+## 2026-12-29
+* **Addition**: IR-22 requests a bounded read of first and exact originals with stream identity and lifecycle checks. It tracks `mori://shinzui/kotei/okf/friction-log/concepts/FRIC-188`.
+
 ## 2026-11-12
 * **Addition**: IR-21 requests that the delivery phase (catch-up or live) of each subscription event reach the Shibuya adapter and appear on its processing span as `kiroku.subscription.state`. It originates from `mori://shinzui/shibuya/masterplans/8-configurable-trace-correlation-for-consumer-spans` and is explicitly non-blocking.
 
