@@ -190,6 +190,17 @@ EOF
 
 Report each GitHub release URL when done.
 
+### 8. Record the release(s) in Mori
+
+For each released package's tag, after it is pushed and its GitHub release is
+published, run `./scripts/record-release-<package>.sh <package>-v<version>`
+(e.g. `./scripts/record-release-kiroku-store.sh kiroku-store-v0.14.0.0`). It
+records the tag as its own release of `shinzui/kiroku`, keyed by the full tag,
+with that version's section of `<package>/CHANGELOG.md` as notes. Mori keeps
+recorded notes permanently, so the changelog section must hold no secret. If
+this step fails, the release is already out; fix the cause and run the same
+command again, which is safe. `--plan` shows what is recorded.
+
 ## Important
 
 - **Always ask the user to confirm** the per-package version bumps and
